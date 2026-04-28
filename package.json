@@ -1,0 +1,55 @@
+{
+  "name": "baileys-rekber",
+  "version": "1.0.0",
+  "description": "Modifikasi @whiskeysockets/baileys untuk bot rekber (escrow) WhatsApp dengan LID Converter otomatis. Mendukung konversi LID dari sumber manapun.",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "keywords": [
+    "baileys",
+    "whatsapp",
+    "rekber",
+    "escrow",
+    "bot",
+    "whatsapp-bot",
+    "lid",
+    "lid-converter",
+    "whiskeysockets",
+    "wa-bot",
+    "rekening-bersama",
+    "indonesia",
+    "jid"
+  ],
+  "author": {
+    "name": "ALDY",
+    "email": "yhgeming1@gmail.com",
+    "url": "https://github.com/ALDY711"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ALDY711/baileys-rekber.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ALDY711/baileys-rekber/issues"
+  },
+  "homepage": "https://github.com/ALDY711/baileys-rekber#readme",
+  "scripts": {
+    "start": "node example/bot.js",
+    "test": "node test/test.js",
+    "prepublishOnly": "npm test"
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "src/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

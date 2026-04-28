@@ -1,0 +1,8 @@
+node_modules/
+auth_info/
+rekber-data/
+*.bak
+*.log
+.DS_Store
+Thumbs.db
+.env

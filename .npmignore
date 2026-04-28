@@ -1,0 +1,23 @@
+# Development files - tidak perlu di npm
+node_modules/
+auth_info/
+rekber-data/
+*.bak
+*.log
+
+# Test & example
+test/
+example/
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Source maps
+*.map
